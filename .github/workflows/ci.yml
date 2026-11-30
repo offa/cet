@@ -31,7 +31,7 @@ jobs:
     name: "msvc"
     steps:
       - uses: actions/checkout@main
-      - uses: TheMrMilchmann/setup-msvc-dev@368ef7d1ee4d1171b31d4a7f67f4d954f903f5a9
+      - uses: TheMrMilchmann/setup-msvc-dev@b01428496a7be6ea8716337c299ffccc9fadc0c8
         with:
           arch: x64
       - uses: offa/conan-action@1132c2e396bf4af73f7196939c0d45e7359f63c8
